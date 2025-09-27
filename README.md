@@ -1,8 +1,8 @@
-# 🚀 AI Stock Screener Agent
+# AI Stock Screener Agent
 
-An intelligent stock screening agent powered by LangGraph and Ollama, featuring both CLI and web interfaces.
+A simple stock screening agent powered by LangGraph and Ollama, featuring both CLI and web interfaces.
 
-## ✨ Features
+## Features
 
 - **AI-Powered Stock Screening**: Natural language queries for stock analysis
 - **Multiple Interfaces**: Both CLI and modern web interface
@@ -10,7 +10,7 @@ An intelligent stock screening agent powered by LangGraph and Ollama, featuring 
 - **Interactive Chat**: Conversational interface for complex queries
 - **Real-time Results**: Live stock data and analysis
 
-## 🛠️ Installation
+## Installation
 
 1. **Install dependencies**:
    ```bash
@@ -25,11 +25,11 @@ An intelligent stock screening agent powered by LangGraph and Ollama, featuring 
    ollama serve
    ```
 
-## 🚀 Usage
+## Usage
 
 ### Quick Start
 ```bash
-python run.py
+uv run run.py
 ```
 This will give you options to choose between:
 - 🌐 Web Interface (Streamlit)
@@ -45,7 +45,7 @@ streamlit run app.py
 python main.py
 ```
 
-## 📊 Available Screeners
+## Available Screeners
 
 - Aggressive Small Caps
 - Day Gainers/Losers
@@ -60,7 +60,7 @@ python main.py
 - Solid Growth Funds
 - Top Mutual Funds
 
-## 💬 Example Queries
+## Example Queries
 
 - "Show me the most active stocks today"
 - "Find me undervalued growth stocks"
@@ -68,7 +68,7 @@ python main.py
 - "What are the best dividend stocks?"
 - "Show me technology stocks with high growth potential"
 
-## 🏗️ Architecture
+## Architecture
 
 - **LangGraph**: Orchestrates the AI workflow
 - **Ollama**: Local LLM inference with qwen2.5:14b
@@ -76,31 +76,4 @@ python main.py
 - **yfinance**: Stock data source
 - **Custom Tool Parser**: Handles LLM tool call formatting
 
-## 📁 Project Structure
 
-```
-stock-screener-agent/
-├── app.py              # Streamlit web interface
-├── main.py             # CLI interface
-├── graph_utils.py      # LangGraph logic
-├── tool.py             # Stock screening tool
-├── run.py              # Launch script
-├── pyproject.toml      # Dependencies
-└── README.md           # This file
-```
-
-## 🔧 Development
-
-The system uses a modular approach:
-- `graph_utils.py`: Contains the core LangGraph logic
-- `tool.py`: Defines the stock screening functionality
-- `app.py`: Streamlit web interface
-- `main.py`: Simple CLI wrapper
-
-## 🤝 Contributing
-
-Feel free to add new screeners, enhance the UI, or add new features!
-
-## 📝 License
-
-MIT License
